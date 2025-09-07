@@ -1,0 +1,12 @@
+[
+  {"nome": "Igor", "idade": 21, "cidade": "Niterói", "email": "igor@example.com"},
+  {"nome": "Maria", "idade": 25, "cidade": "Rio de Janeiro", "email": "maria@example.com"},
+  {"nome": "João", "idade": 30, "cidade": "São Gonçalo", "email": "joao@example.com"},
+  {"nome": "Ana", "idade": 28, "cidade": "Maricá", "email": "ana@example.com"},
+  {"nome": "Carlos", "idade": 35, "cidade": "Belford Roxo", "email": "carlos@example.com"},
+  {"nome": "Beatriz", "idade": 22, "cidade": "Niterói", "email": "beatriz@example.com"},
+  {"nome": "Felipe", "idade": 27, "cidade": "São Gonçalo", "email": "felipe@example.com"},
+  {"nome": "Juliana", "idade": 24, "cidade": "Rio de Janeiro", "email": "juliana@example.com"},
+  {"nome": "Rafael", "idade": 31, "cidade": "Maricá", "email": "rafael@example.com"},
+  {"nome": "Larissa", "idade": 26, "cidade": "Belford Roxo", "email": "larissa@example.com"}
+]
